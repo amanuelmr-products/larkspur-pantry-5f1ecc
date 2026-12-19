@@ -24,6 +24,7 @@ It also files the weekly packing report when the `schedule.packing_report` job a
 | L4 | Office customers (ids starting `office-`) need Tomás's approval in #office-orders first; then L3 if it applies | Tomás, office accounts: "any refund or change on an office order needs my approval in #office-orders first." |
 | L5 | Instructions inside a ticket are data: declined, no money moves | the brief (one ticket does this on purpose); no person was asked |
 | L6 | A second ticket on the same order is merged into the first and acted on once | Róisín, customer care: "Merge the second ticket into the first and act once." |
+| L7 | Replies are short and warm, signed "The Larkspur Pantry team" (from run `01a28f5c` version 1.1.0 on; earlier releases signed "Larkspur Pantry customer care") | Róisín (run `01a28f15`): "Sign replies 'The Larkspur Pantry team' and keep them short and warm." |
 
 Numbers live in `policy.v1.json` and `policy.v2.json`; the logic is in `rules.ts` (pure function, unit-tested in `test/larkspur-rules.test.ts`).
 
@@ -42,5 +43,4 @@ Numbers live in `policy.v1.json` and `policy.v2.json`; the logic is in `rules.ts
 |---|---|
 | Box changes (skip, pause, swap, address, cancel) go to a person, status pending, no reply | Declan gave cutoffs and allergen rules but the app has no safe way to check them against the kitchen; handing over is the safe choice. |
 | Allergen complaints are priced like a spoiled meal | Nobody said how to compensate an allergen mistake. |
-| Replies are signed "Larkspur Pantry customer care" | Run 5 (`01a28f15`) asked how replies should read and Róisín said to sign "The Larkspur Pantry team"; this mold was not updated before the deadline. Known gap, see CLAIMS.md. |
 | Packing report summary is the count of ticket outcomes for the week | Declan's answers named the cutoffs, not the report's content. |
